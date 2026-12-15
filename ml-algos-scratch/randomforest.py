@@ -87,6 +87,8 @@ if __name__=='__main__':
 
     tree_counts = [10, 25, 50, 100, 125, 150, 175, 200, 250, 300, 400, 500, 1000]
     depths = [3, 4, 5, 6, 7, 8, 9]
+
+    # Tried depths 3–9 and 10–1000 trees; best was depth 6, which is what the final 2000-tree forest uses
     for i in depths:
         forest = RandomForest(tree_count=1, feature_count=4, max_depth=i)
         print(i,"Trees",end=" ")

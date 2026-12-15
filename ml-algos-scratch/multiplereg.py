@@ -2,8 +2,6 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-data = pd.read_csv('datasets/Student_Performance.csv')
-
 # Hours Studied, Previous Scores, Extracurricular Activities, Sleep Hours, Sample Question Papers Practiced, Performance Index
 
 class MultipleRegression:
@@ -46,6 +44,8 @@ class MultipleRegression:
         scaled_df = (df-self.mean)/self.std
         return scaled_df@self.weights + self.bias
 
+if __name__=="__main__":
+    data = pd.read_csv('datasets/Student_Performance.csv')
         
     
 '''
@@ -116,15 +116,6 @@ values = np.array([
 # testing_mse = np.mean((testing_answers - y)**2)
 
 # print(f"Weights + bias: {model.weights, model.bias} | Testing MSE: {testing_mse}")
-
-
-
-
-
-
-
-
-# vibecoded plotting
 
 # fig, axes = plt.subplots(2, 3, figsize=(15, 8))
 
