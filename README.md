@@ -1,6 +1,6 @@
 # ml-learn
 
-Classic machine learning algorithms implemented from scratch in Python and NumPy: no scikit-learn, no PyTorch. I wrote these to understand how each method works, including deriving the gradients by hand (the derivations are in the code comments). Thank you to [StatQuest](https://www.youtube.com/c/joshstarmer) for teaching me all of these algorithms.
+Classic machine learning algorithms implemented from scratch in Python and NumPy. I followed [StatQuest's](https://www.youtube.com/c/joshstarmer) videos to learn each algorithm, and then I wrote each to understand they work, including deriving the gradients by hand (some derivations are in the code comments).
 
 ## Highlights
 
@@ -22,7 +22,7 @@ Classic machine learning algorithms implemented from scratch in Python and NumPy
 | `randomforest.py` | Random forest with out-of-bag evaluation | Titanic |
 | `neuralnet.py` | 3-layer neural network with backpropagation | MNIST |
 
-## Titanic pipeline
+## Titanic pipeline (random forest, decision tree)
 
 - Encoded sex as a binary feature.
 - Filled in missing ages by predicting them with my own multiple regression model (from `multiplereg.py`), trained on passengers with known ages using class, sex, siblings/spouses, parents/children and fare.
