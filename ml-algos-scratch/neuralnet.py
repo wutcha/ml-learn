@@ -103,7 +103,7 @@ with open("datasets/mnist/t10k-labels.idx1-ubyte", "rb") as f:
 
 if __name__ == '__main__':
     np.set_printoptions(linewidth=100)
-    model = MNIST(epoch=50,rate=0.025,batch_size=100)
+    model = MNIST(epoch=50,rate=0.05,batch_size=100)
     model.fit(train_data, train_labels)
     print(model.w1.shape)
     x = model.predict(test_data)
